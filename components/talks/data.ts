@@ -66,7 +66,7 @@ export const PLATFORMS: PlatformInfo[] = [
     platform: "Qiita",
     count: 51,
     since: "2015",
-    role: "初期から書き溜めてきた実装TIPSのアーカイブ。5,400+ Contributions。",
+    role: "初期から書き溜めてきた実装TIPSのアーカイブ。5,300+ Contributions。",
     icon: "fa-folder-open",
     url: "https://qiita.com/fumiyasac@github",
   },
