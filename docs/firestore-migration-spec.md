@@ -4,7 +4,7 @@
 
 `data/*.json`（+ `types/*.ts`）と `docs/FIREBASE_CMS_DESIGN.md` の Firestore コレクション設計案を突き合わせた結果を記録する。Phase 3（Firestore + 管理画面での CMS 化）に移行する際のフィールドマッピング、スキーマ差分、管理画面フォーム設計を本書に集約する。
 
-本書は 2026-10-10 時点のマスターブランチを基準に作成した。実データは `data/*.json` に、型は `types/*.ts` に、Firestore 設計は `docs/FIREBASE_CMS_DESIGN.md` に存在する。
+本書は 2026-10-10 時点のマスターブランチを基準に作成した。2026-12-24 に timeline セクションを追加。実データは `data/*.json` に、型は `types/*.ts` に、Firestore 設計は `docs/FIREBASE_CMS_DESIGN.md` に存在する。
 
 ## 用語
 
@@ -270,34 +270,40 @@ Firestore 化する場合は `pages/showcase_gishohaku` のような単一ドキ
 
 ### timeline
 
-**data.ts のパス:** `components/timeline/data.ts`（JSON 未切り出し、TypeScript リテラル保持）
+**data.ts のパス:** `types/timeline.ts` + `data/timeline.json`
 **Firestore コレクション名:** `timeline/`
-**エントリ数:** 16（2003〜2025）
+**エントリ数:** 16（2003年〜2025年）
 
 **フィールド比較:**
 
 | フィールド名 | data.ts の型 | Firestore 設計の型 | 差分 |
 |---|---|---|---|
-| year | string（例「2003」） | number | 型不一致（Firestore は number） |
-| month | ─ | number \| null | 設計のみ（実データでは年単位のみ） |
-| subtitle | string | ─ | data.ts のみ（一言テーマ） |
-| paragraphs | string[] | ─ | data.ts のみ（本文段落配列） |
-| title | ─ | string | 設計のみ（`subtitle` が近いが命名違い） |
-| description | ─ | string | 設計のみ（`paragraphs` を結合すれば対応可能） |
-| keywords | string[] | ─ | data.ts のみ（Chip 表示用） |
-| category | ─ | `"career" \| "book" \| "talk" \| "oss"` | 設計のみ（実データでは未使用） |
+| year | string（表示用西暦） | number（クエリ用） | 型不一致（表示は string、Firestore では number にして orderBy 高速化。表示用 string は year.toString() で導出） |
+| subtitle | string | string | 一致 |
+| paragraphs | string[] | string[]（または map[] で段落ごとの装飾を持たせる） | 一致（将来的にリッチテキスト化する場合は map[] へ拡張） |
+| keywords | string[] | string[] | 一致 |
+| month | ─ | number（optional、ソート補助） | 設計のみ（firestore.indexes.json に year+month DESC の複合インデックスあり。年内の順序を制御する場合に使用） |
+| sortOrder | ─ | number（optional） | 設計のみ（同一年内に複数エントリがある場合のソート用。現状は1年1エントリなので不要だが、将来の拡張に備える） |
 
-**timeline は data.ts と設計のズレが最も大きい。** 命名も分類方針も揃っておらず、JSON 切り出しも未実施。Phase 3 前に **再設計**（命名統一・サブタイトル/本文分離の方針確定）が必要。
+**Closing データの扱い:**
+
+Timeline ページにはエントリ一覧のほかに Closing セクション（3つの「力」+ 本文）がある。
+これらは Firestore には格納せず、コードに残す（更新頻度が極めて低く、管理画面から編集する必要がないため）。
+
+| データ | 現在の場所 | Firestore 化 | 理由 |
+|---|---|---|---|
+| closingForces | data/timeline.json | しない | 3件固定。ページの「まとめ」文面であり、コンテンツデータではない |
+| closingBody | data/timeline.json | しない | 同上 |
 
 **管理画面フォーム設計（逆算）:**
 
 | フィールド | 入力タイプ | 必須 | 備考 |
 |---|---|---|---|
-| year | 数値 | ○ | 2003 〜 現在 |
-| subtitle | テキスト（1行） | ○ | 一言テーマ（設計の `title` に相当） |
-| paragraphs | テキストエリア（複数段落、空行区切り） | ○ | |
-| keywords | タグ配列（複数選択/自由入力） | ○ | 4〜6 個 |
-| category | セレクト（単一選択） | ─ | 設計由来の任意フィールド |
+| year | 数値（4桁） | ○ | 2003〜現在。ドキュメントIDは `timeline_{year}` とする |
+| subtitle | テキスト（1行） | ○ | 一言テーマ |
+| paragraphs | テキストエリア（複数行、1段落 = 1行） | ○ | 段落配列 |
+| keywords | タグ配列（複数選択/自由入力） | ○ | 技術キーワード |
+| month | 数値（1〜12） | ─ | 年内ソート用（空なら 1 扱い） |
 
 ## 全体サマリー
 
