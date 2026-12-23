@@ -232,6 +232,23 @@
         "AI",
         "Conference"
       ]
+    },
+    {
+      "year": "2026",
+      "subtitle": "Flutter・TypeScriptへの越境とカンファレンス登壇",
+      "paragraphs": [
+        "本業ではiOS（Swift）・Android（Kotlin）のネイティブ開発から、Flutter（Dart）やTypeScriptへと技術領域を越境しました。翻訳レビューや技術同人誌の執筆に加え、2冊の書籍への寄稿も実現しています。",
+        "iOSDC Japan 2026パンフレット原稿への寄稿やDroidKaigi 2026公式アプリへのContributionなど、プラットフォームを横断した貢献を続けながら、FlutterKaigi 2026では30分の登壇を果たしました。ネイティブで培った経験を、クロスプラットフォームの世界でも活かす新たなフェーズに入っています。"
+      ],
+      "keywords": [
+        "Flutter",
+        "Dart",
+        "TypeScript",
+        "FlutterKaigi",
+        "iOSDC Japan",
+        "DroidKaigi",
+        "Manuscript"
+      ]
     }
   ],
   "closingForces": [
