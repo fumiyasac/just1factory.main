@@ -367,6 +367,19 @@
     },
     {
       "id": "repo-029",
+      "slug": "snack_selector",
+      "category": "flutter",
+      "title": "Flutter + Riverpod + Claude APIによるスワイプ型レシピ提案アプリサンプル",
+      "description": "Tinder風のスワイプUIでレシピを選別しつつ、Claude APIをコンシェルジュとして組み込み自然言語条件(例:卵不使用・30分以内)から既存レシピIDを選ばせる構成にしたFlutter + Riverpod + Express/Prisma/MySQLのサンプル。LLMにレシピを創作させず既存IDのみを返す tool use 強制・タグ囲みによるプロンプトインジェクション対策・1ユーザー毎分5リクエストのレート制限まで組み込み、AI連携を実プロダクトへ乗せる際の設計引き出しとして位置付けている。",
+      "stack": [
+        "Flutter",
+        "Riverpod",
+        "Claude API"
+      ],
+      "url": "https://github.com/fumiyasac/snack_selector"
+    },
+    {
+      "id": "repo-030",
       "slug": "MatchedGeometryEffectShowcase",
       "category": "research",
       "title": "UIKit / SwiftUI / iOS 18新APIで画面遷移表現を比較する調査用リポジトリ",
@@ -379,7 +392,7 @@
       "url": "https://github.com/fumiyasac/MatchedGeometryEffectShowcase"
     },
     {
-      "id": "repo-030",
+      "id": "repo-031",
       "slug": "SimpleGraphQLPractice",
       "category": "research",
       "title": "Apollo 0.x / 1.x系の差分調査用リポジトリ",
