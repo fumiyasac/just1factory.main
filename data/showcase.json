@@ -289,19 +289,6 @@
     },
     {
       "id": "repo-023",
-      "slug": "snack_selector",
-      "category": "flutter",
-      "title": "Flutter + Riverpod + Claude APIによるスワイプ型レシピ提案アプリサンプル",
-      "description": "Tinder風のスワイプUIでレシピを選別しつつ、Claude APIをコンシェルジュとして組み込み自然言語条件(例:卵不使用・30分以内)から既存レシピIDを選ばせる構成にしたFlutter + Riverpod + Express/Prisma/MySQLのサンプル。LLMにレシピを創作させず既存IDのみを返す tool use 強制・タグ囲みによるプロンプトインジェクション対策・1ユーザー毎分5リクエストのレート制限まで組み込み、AI連携を実プロダクトへ乗せる際の設計引き出しとして位置付けている。",
-      "stack": [
-        "Flutter",
-        "Riverpod",
-        "Claude API"
-      ],
-      "url": "https://github.com/fumiyasac/snack_selector"
-    },
-    {
-      "id": "repo-024",
       "slug": "recipe_search_app",
       "category": "flutter",
       "title": "Flutter + Riverpod + driftによるレシピ検索・献立管理アプリサンプル",
@@ -314,7 +301,7 @@
       "url": "https://github.com/fumiyasac/recipe_search_app"
     },
     {
-      "id": "repo-025",
+      "id": "repo-024",
       "slug": "vocabulary_learning",
       "category": "flutter",
       "title": "Flutter + Riverpod + Driftの擬似単語帳アプリサンプル",
@@ -327,7 +314,7 @@
       "url": "https://github.com/fumiyasac/vocabulary_learning"
     },
     {
-      "id": "repo-026",
+      "id": "repo-025",
       "slug": "searchable_combobox",
       "category": "flutter",
       "title": "複数ライブラリを組み合わせたFlutterの複合検索UI実装",
@@ -340,7 +327,7 @@
       "url": "https://github.com/fumiyasac/searchable_combobox"
     },
     {
-      "id": "repo-027",
+      "id": "repo-026",
       "slug": "riverpod_firestore_example",
       "category": "flutter",
       "title": "Flutter + Riverpod + Firestoreの学習参考書メモアプリ",
@@ -353,7 +340,7 @@
       "url": "https://github.com/fumiyasac/riverpod_firestore_example"
     },
     {
-      "id": "repo-028",
+      "id": "repo-027",
       "slug": "commerce_style_sample_app",
       "category": "flutter",
       "title": "Flutter + Riverpodによるプロダクト一覧の無限スクロール実装",
@@ -366,7 +353,7 @@
       "url": "https://github.com/fumiyasac/commerce_style_sample_app"
     },
     {
-      "id": "repo-029",
+      "id": "repo-028",
       "slug": "todo_style_example_app",
       "category": "flutter",
       "title": "Flutter + RiverpodによるToDoリスト型UI実装サンプル",
@@ -377,6 +364,19 @@
         "ToDo"
       ],
       "url": "https://github.com/fumiyasac/todo_style_example_app"
+    },
+    {
+      "id": "repo-029",
+      "slug": "snack_selector",
+      "category": "flutter",
+      "title": "Flutter + Riverpod + Claude APIによるスワイプ型レシピ提案アプリサンプル",
+      "description": "Tinder風のスワイプUIでレシピを選別しつつ、Claude APIをコンシェルジュとして組み込み自然言語条件(例:卵不使用・30分以内)から既存レシピIDを選ばせる構成にしたFlutter + Riverpod + Express/Prisma/MySQLのサンプル。LLMにレシピを創作させず既存IDのみを返す tool use 強制・タグ囲みによるプロンプトインジェクション対策・1ユーザー毎分5リクエストのレート制限まで組み込み、AI連携を実プロダクトへ乗せる際の設計引き出しとして位置付けている。",
+      "stack": [
+        "Flutter",
+        "Riverpod",
+        "Claude API"
+      ],
+      "url": "https://github.com/fumiyasac/snack_selector"
     },
     {
       "id": "repo-030",
