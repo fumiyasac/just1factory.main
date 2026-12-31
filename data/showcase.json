@@ -16,6 +16,19 @@
     },
     {
       "id": "repo-002",
+      "slug": "SutraCopyingShowCases",
+      "category": "swiftui",
+      "title": "SwiftUI + TCA + GraphQLによる金沢旅行アプリの写経ショーケース",
+      "description": "SwiftUI + The Composable Architecture と Go + GraphQL(gqlparser) + MySQL 8.4 バックエンドを組み合わせた、英語話者向け金沢旅行アプリの写経型リファレンス実装。Explore / Stories / Itineraries の3機能モジュールを Fixture と Live の2スキームで切り替え可能にし、Design System モジュール・Snapshot テスト・Swift Testing(52本)・Dark Mode / Dynamic Type xxxLarge の網羅まで含めて、iOS 26 / Swift 6 時代のプロダクト構成を手で辿り直す題材として位置付けている。",
+      "stack": [
+        "SwiftUI",
+        "TCA",
+        "GraphQL"
+      ],
+      "url": "https://github.com/fumiyasac/SutraCopyingShowCases"
+    },
+    {
+      "id": "repo-003",
       "slug": "MediaStyleViewSwiftUI",
       "category": "swiftui",
       "title": "SwiftData + Swift Concurrencyで作るレシピ献立管理アプリサンプル",
@@ -28,7 +41,7 @@
       "url": "https://github.com/fumiyasac/MediaStyleViewSwiftUI"
     },
     {
-      "id": "repo-003",
+      "id": "repo-004",
       "slug": "SimpleObservationViperExample",
       "category": "swiftui",
       "title": "SwiftUI + VIPER + Observationの実装サンプル",
@@ -41,7 +54,7 @@
       "url": "https://github.com/fumiyasac/SimpleObservationViperExample"
     },
     {
-      "id": "repo-004",
+      "id": "repo-005",
       "slug": "SimpleMediaReaderExample",
       "category": "swiftui",
       "title": "SwiftData + インタラクティブ画面遷移のメディア一覧サンプル",
@@ -54,7 +67,7 @@
       "url": "https://github.com/fumiyasac/SimpleMediaReaderExample"
     },
     {
-      "id": "repo-005",
+      "id": "repo-006",
       "slug": "CharacteristicStyleSwiftUIExample",
       "category": "swiftui",
       "title": "特徴的なUIをトレース&応用したSwiftUI実装サンプル",
@@ -67,7 +80,7 @@
       "url": "https://github.com/fumiyasac/CharacteristicStyleSwiftUIExample"
     },
     {
-      "id": "repo-006",
+      "id": "repo-007",
       "slug": "ScrollableTabActionExample",
       "category": "swiftui",
       "title": "ScrollViewReaderを活用したTab型表現のSwiftUI実装サンプル",
@@ -80,7 +93,7 @@
       "url": "https://github.com/fumiyasac/ScrollableTabActionExample"
     },
     {
-      "id": "repo-007",
+      "id": "repo-008",
       "slug": "TinderCartExampleSwiftUI",
       "category": "swiftui",
       "title": "Tinder風のCard切り替え操作のSwiftUI実装サンプル",
@@ -93,7 +106,7 @@
       "url": "https://github.com/fumiyasac/TinderCartExampleSwiftUI"
     },
     {
-      "id": "repo-008",
+      "id": "repo-009",
       "slug": "SwiftUIAndReduxExample",
       "category": "swiftui",
       "title": "SwiftUI + Reduxによる画面状態管理サンプル",
@@ -106,7 +119,7 @@
       "url": "https://github.com/fumiyasac/SwiftUIAndReduxExample"
     },
     {
-      "id": "repo-009",
+      "id": "repo-010",
       "slug": "LikeCoodinatorLayoutExample",
       "category": "swiftui",
       "title": "AndroidのCoordinatorLayout風の動きをSwiftUIで実装",
@@ -117,19 +130,6 @@
         "Cross-OS UI"
       ],
       "url": "https://github.com/fumiyasac/LikeCoodinatorLayoutExample"
-    },
-    {
-      "id": "repo-010",
-      "slug": "SutraCopyingShowCases",
-      "category": "swiftui",
-      "title": "SwiftUI + TCA + GraphQLによる金沢旅行アプリの写経ショーケース",
-      "description": "SwiftUI + The Composable Architecture と Go + GraphQL(gqlparser) + MySQL 8.4 バックエンドを組み合わせた、英語話者向け金沢旅行アプリの写経型リファレンス実装。Explore / Stories / Itineraries の3機能モジュールを Fixture と Live の2スキームで切り替え可能にし、Design System モジュール・Snapshot テスト・Swift Testing(52本)・Dark Mode / Dynamic Type xxxLarge の網羅まで含めて、iOS 26 / Swift 6 時代のプロダクト構成を手で辿り直す題材として位置付けている。",
-      "stack": [
-        "SwiftUI",
-        "TCA",
-        "GraphQL"
-      ],
-      "url": "https://github.com/fumiyasac/SutraCopyingShowCases"
     },
     {
       "id": "repo-011",
