@@ -216,11 +216,11 @@ Manuscript は性質の異なる 6 サブセクションを持つため、Firest
 
 **data.ts のパス:** `types/showcase.ts` + `data/showcase.json`
 **Firestore コレクション名:** 近いのは `works/`（ただし構造が異なる）
-**エントリ数:** repos 27 件 + gishohaku 1 ドキュメント
+**エントリ数:** repos 32 件 + gishohaku 1 ドキュメント
 
 showcase は 2 ブロックで構成される：
 
-- **`showcase.repos`**（27 件）: 個人開発リポジトリの配列。Firestore 設計の `works/` にほぼ対応
+- **`showcase.repos`**（32 件）: 個人開発リポジトリの配列。Firestore 設計の `works/` にほぼ対応
 - **`showcase.gishohaku`**（1 ドキュメント）: 技書博公式サイト運用保守の単一ドキュメント（`siteUrl` / `highlights` / `stack` / `osc`）
 
 #### showcase.repos vs works/
@@ -313,7 +313,7 @@ Timeline ページにはエントリ一覧のほかに Closing セクション�
 | books | 6 | 5（id / releasedAt / priceNotes / coverAlt / commercialNote） | 0 | 4（publishedAt / description / price / githubUrl） | 4（title / coverImage / amazonUrl / boothUrl / sortOrder） |
 | design | 10 | 10（section / slug / image / title / subtitle / date / venue / description / url / id） | 0 | 0 | 0（設計未定義） |
 | manuscript | 63 | 全フィールド | 0 | 0 | 0（設計未定義） |
-| showcase.repos | 27 | 2（id / featured） | 2（thumbnails / technologies（名称差）） | 2（category / url↔githubUrl 命名差） | 2（title / description） |
+| showcase.repos | 32 | 2（id / featured） | 2（thumbnails / technologies（名称差）） | 2（category / url↔githubUrl 命名差） | 2（title / description） |
 | showcase.gishohaku | 1 | 全フィールド | 0 | 0 | 0（設計未定義） |
 | timeline | 16 | 3（subtitle / paragraphs / keywords） | 3（month / title / description / category） | 1（year） | 0 |
 
